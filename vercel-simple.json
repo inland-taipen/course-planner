@@ -1,0 +1,9 @@
+{
+  "name": "course-planner-frontend",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
